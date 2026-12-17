@@ -1,0 +1,20 @@
+name: hire-overseas
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - recruiting
+    - hiring
+    - remote-talent
+    - staffing
+    - hr
+    - remote
+about:
+  title: Hire Overseas
+  description: Search vetted remote professionals in the Philippines, Latin America, and Africa, benchmark salaries, estimate US hiring savings, view anonymized resumes, and request introductions.
+  icon: https://www.google.com/s2/favicons?domain=hireoverseas.com&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://api.hireoverseas.com/mcp
