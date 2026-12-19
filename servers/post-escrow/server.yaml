@@ -1,0 +1,23 @@
+name: post-escrow
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - guest-posts
+    - seo
+    - publishing
+    - escrow
+    - remote
+about:
+  title: PostEscrow
+  description: "Direct-publisher guest posts backed by 12-month live escrow"
+  icon: https://raw.githubusercontent.com/IRL-MCPs/post-escrow-mcp/main/icon.png
+remote:
+  transport_type: streamable-http
+  url: https://postescrow.com/mcp
+oauth:
+  - provider: post-escrow
+    secret: post-escrow.personal_access_token
+    env: POST_ESCROW_PERSONAL_ACCESS_TOKEN

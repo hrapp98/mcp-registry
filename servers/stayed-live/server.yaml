@@ -1,0 +1,23 @@
+name: stayed-live
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: monitoring
+  tags:
+    - website-monitoring
+    - change-detection
+    - alerts
+    - backlinks
+    - remote
+about:
+  title: StayedLive
+  description: "24/7 website, competitor change, restock, and backlink takedown monitor"
+  icon: https://raw.githubusercontent.com/IRL-MCPs/stayed-live-mcp/main/icon.png
+remote:
+  transport_type: streamable-http
+  url: https://stayedlive.com/mcp
+oauth:
+  - provider: stayed-live
+    secret: stayed-live.personal_access_token
+    env: STAYED_LIVE_PERSONAL_ACCESS_TOKEN

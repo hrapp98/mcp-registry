@@ -1,0 +1,23 @@
+name: book-with-human
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - booking
+    - appointments
+    - phone-calls
+    - assistant
+    - remote
+about:
+  title: BookWithHuman
+  description: "Real human assistants call venues that do not offer online booking and lock in your slot."
+  icon: https://raw.githubusercontent.com/IRL-MCPs/book-with-human-mcp/main/icon.png
+remote:
+  transport_type: streamable-http
+  url: https://bookwithhuman.com/mcp
+oauth:
+  - provider: book-with-human
+    secret: book-with-human.personal_access_token
+    env: BOOK_WITH_HUMAN_PERSONAL_ACCESS_TOKEN

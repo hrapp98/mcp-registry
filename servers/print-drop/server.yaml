@@ -1,0 +1,23 @@
+name: print-drop
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - printing
+    - print-collateral
+    - fulfillment
+    - shipping
+    - remote
+about:
+  title: PrintDropHQ
+  description: "Preflight, print, and ship menus, flyers, posters, stickers, business cards, and booklets."
+  icon: https://raw.githubusercontent.com/IRL-MCPs/print-drop-mcp/main/icon.png
+remote:
+  transport_type: streamable-http
+  url: https://printdrophq.com/mcp
+oauth:
+  - provider: print-drop
+    secret: print-drop.personal_access_token
+    env: PRINT_DROP_PERSONAL_ACCESS_TOKEN

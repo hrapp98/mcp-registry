@@ -1,0 +1,23 @@
+name: human-cancel
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - subscriptions
+    - bills
+    - negotiation
+    - support
+    - remote
+about:
+  title: HumanCancel
+  description: "Real human advocates sit on hold to cancel subscriptions and negotiate lower bills."
+  icon: https://raw.githubusercontent.com/IRL-MCPs/human-cancel-mcp/main/icon.png
+remote:
+  transport_type: streamable-http
+  url: https://humancancel.com/mcp
+oauth:
+  - provider: human-cancel
+    secret: human-cancel.personal_access_token
+    env: HUMAN_CANCEL_PERSONAL_ACCESS_TOKEN

@@ -1,0 +1,23 @@
+name: overseas-salary
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: search
+  tags:
+    - salaries
+    - compensation
+    - hiring
+    - benchmarks
+    - remote
+about:
+  title: OverseasSalary
+  description: "Global 2026 offshore salary benchmark estimates and hiring plans."
+  icon: https://raw.githubusercontent.com/IRL-MCPs/overseas-salary-mcp/main/icon.png
+remote:
+  transport_type: streamable-http
+  url: https://overseassalary.com/mcp
+oauth:
+  - provider: overseas-salary
+    secret: overseas-salary.personal_access_token
+    env: OVERSEAS_SALARY_PERSONAL_ACCESS_TOKEN

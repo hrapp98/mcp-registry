@@ -1,0 +1,23 @@
+name: florist-drop
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - flowers
+    - delivery
+    - gifting
+    - ecommerce
+    - remote
+about:
+  title: FloristDrop
+  description: "Same-day local flower delivery arranged directly with top-rated neighborhood florists."
+  icon: https://raw.githubusercontent.com/IRL-MCPs/florist-drop-mcp/main/icon.png
+remote:
+  transport_type: streamable-http
+  url: https://floristdrop.com/mcp
+oauth:
+  - provider: florist-drop
+    secret: florist-drop.personal_access_token
+    env: FLORIST_DROP_PERSONAL_ACCESS_TOKEN

@@ -1,0 +1,23 @@
+name: file-it
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - filings
+    - forms
+    - permits
+    - compliance
+    - remote
+about:
+  title: PortalFiler
+  description: "Submit legacy web forms and business or civic portals with verified confirmation proof."
+  icon: https://raw.githubusercontent.com/IRL-MCPs/file-it-mcp/main/icon.png
+remote:
+  transport_type: streamable-http
+  url: https://portalfiler.com/mcp
+oauth:
+  - provider: file-it
+    secret: file-it.personal_access_token
+    env: FILE_IT_PERSONAL_ACCESS_TOKEN

@@ -1,0 +1,23 @@
+name: share-my-report
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: documentation
+  tags:
+    - reports
+    - publishing
+    - markdown
+    - html
+    - remote
+about:
+  title: ShareMyReport
+  description: "Turn HTML reports, proposals, and styled Markdown documents into live tracked web pages."
+  icon: https://raw.githubusercontent.com/IRL-MCPs/share-my-report-mcp/main/icon.png
+remote:
+  transport_type: streamable-http
+  url: https://sharemyreport.com/mcp
+oauth:
+  - provider: share-my-report
+    secret: share-my-report.personal_access_token
+    env: SHARE_MY_REPORT_PERSONAL_ACCESS_TOKEN

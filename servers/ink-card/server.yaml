@@ -1,0 +1,23 @@
+name: ink-card
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: communication
+  tags:
+    - handwritten-cards
+    - gift-cards
+    - mail
+    - outreach
+    - remote
+about:
+  title: InkCardHQ
+  description: "Real pen-written cards and physical gift cards, mailed from our card desk."
+  icon: https://raw.githubusercontent.com/IRL-MCPs/ink-card-mcp/main/icon.png
+remote:
+  transport_type: streamable-http
+  url: https://inkcardhq.com/mcp
+oauth:
+  - provider: ink-card
+    secret: ink-card.personal_access_token
+    env: INK_CARD_PERSONAL_ACCESS_TOKEN

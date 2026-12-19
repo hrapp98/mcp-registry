@@ -1,0 +1,23 @@
+name: send-real-ink
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: communication
+  tags:
+    - handwritten-letters
+    - mail
+    - outreach
+    - stationery
+    - remote
+about:
+  title: SendRealInk
+  description: "Send real handwritten letters on heavy stationery with real pen ink and postage stamps."
+  icon: https://raw.githubusercontent.com/IRL-MCPs/send-real-ink-mcp/main/icon.png
+remote:
+  transport_type: streamable-http
+  url: https://sendrealink.com/mcp
+oauth:
+  - provider: send-real-ink
+    secret: send-real-ink.personal_access_token
+    env: SEND_REAL_INK_PERSONAL_ACCESS_TOKEN

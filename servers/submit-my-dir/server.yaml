@@ -1,0 +1,23 @@
+name: submit-my-dir
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - directories
+    - product-launch
+    - marketing
+    - submissions
+    - remote
+about:
+  title: SubmitMyDir
+  description: "Launch your product across 50+ startup & AI directories"
+  icon: https://raw.githubusercontent.com/IRL-MCPs/submit-my-dir-mcp/main/icon.png
+remote:
+  transport_type: streamable-http
+  url: https://submitmydir.com/mcp
+oauth:
+  - provider: submit-my-dir
+    secret: submit-my-dir.personal_access_token
+    env: SUBMIT_MY_DIR_PERSONAL_ACCESS_TOKEN

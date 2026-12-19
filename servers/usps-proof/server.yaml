@@ -1,0 +1,23 @@
+name: usps-proof
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: communication
+  tags:
+    - usps
+    - certified-mail
+    - physical-mail
+    - compliance
+    - remote
+about:
+  title: USPSProof
+  description: "Send physical USPS First-Class and Certified Mail with Return Receipt directly from chat."
+  icon: https://raw.githubusercontent.com/IRL-MCPs/usps-proof-mcp/main/icon.png
+remote:
+  transport_type: streamable-http
+  url: https://uspsproof.com/mcp
+oauth:
+  - provider: usps-proof
+    secret: usps-proof.personal_access_token
+    env: USPS_PROOF_PERSONAL_ACCESS_TOKEN

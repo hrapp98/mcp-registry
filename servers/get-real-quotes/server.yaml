@@ -1,0 +1,23 @@
+name: get-real-quotes
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - quotes
+    - vendors
+    - procurement
+    - local-services
+    - remote
+about:
+  title: GetRealQuotes
+  description: "Real human operators call local vendors and return 3 itemized quotes."
+  icon: https://raw.githubusercontent.com/IRL-MCPs/get-real-quotes-mcp/main/icon.png
+remote:
+  transport_type: streamable-http
+  url: https://getrealquotes.com/mcp
+oauth:
+  - provider: get-real-quotes
+    secret: get-real-quotes.personal_access_token
+    env: GET_REAL_QUOTES_PERSONAL_ACCESS_TOKEN

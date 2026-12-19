@@ -1,0 +1,23 @@
+name: real-user-qa
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: devops
+  tags:
+    - qa
+    - testing
+    - bug-reports
+    - usability
+    - remote
+about:
+  title: RealUserQA
+  description: "Real human QA testers test your URL, signup, or checkout flow and return a 3-minute bug video."
+  icon: https://raw.githubusercontent.com/IRL-MCPs/real-user-qa-mcp/main/icon.png
+remote:
+  transport_type: streamable-http
+  url: https://realuserqa.com/mcp
+oauth:
+  - provider: real-user-qa
+    secret: real-user-qa.personal_access_token
+    env: REAL_USER_QA_PERSONAL_ACCESS_TOKEN

@@ -1,0 +1,23 @@
+name: human-secret-shop
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: analytics
+  tags:
+    - mystery-shopping
+    - competitive-intelligence
+    - sales
+    - audits
+    - remote
+about:
+  title: HumanSecretShop
+  description: "Real human mystery shoppers audit competitor sales funnels, demos, packaging, and onboarding."
+  icon: https://raw.githubusercontent.com/IRL-MCPs/human-secret-shop-mcp/main/icon.png
+remote:
+  transport_type: streamable-http
+  url: https://humansecretshop.com/mcp
+oauth:
+  - provider: human-secret-shop
+    secret: human-secret-shop.personal_access_token
+    env: HUMAN_SECRET_SHOP_PERSONAL_ACCESS_TOKEN
